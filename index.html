@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Noche IQ Blog — Ebooks, tech reviews, and PC & mobile wallpapers by Dennis Otieno.">
+    <meta name="keywords" content="blog, ebooks, tech reviews, wallpapers, web development, Dennis Otieno, Noche IQ">
+    <meta name="author" content="Dennis Otieno">
+    <title>Noche IQ Blog | Ebooks, Tech Reviews &amp; Wallpapers</title>
+    <meta name="theme-color" content="#667eea">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5.3.3 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <!-- Boxicons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg py-3 px-4 px-md-5 border-bottom border-light-subtle bg-white/80 backdrop-blur-md position-sticky top-0 z-3">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center gap-2 text-dark fw-bold fs-5 letter-spacing-wide" href="#home">
+                <i class='bx bx-book-open text-primary'></i>
+                <span>Noche IQ <span class="text-primary">Blog</span></span>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link fw-semibold text-dark hover-text-primary px-3" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold text-dark hover-text-primary px-3" href="#ebooks">Ebooks</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold text-dark hover-text-primary px-3" href="#reviews">Tech Reviews</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold text-dark hover-text-primary px-3" href="#wallpapers">Wallpapers</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold text-dark hover-text-primary px-3" href="#about">About</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-primary px-4 py-2 rounded-pill fw-semibold" href="https://dennis-otieno-portfolio.vercel.app" target="_blank" rel="noopener noreferrer">
+                            <i class='bx bx-left-arrow-alt me-1'></i> Portfolio
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero position-relative overflow-hidden d-flex align-items-center">
+        <div class="container px-4 px-md-5 position-relative z-2 text-center">
+            <span class="badge bg-gradient text-white fw-semibold px-3 py-2 mb-3 d-inline-block">
+                <span class="pulse-indicator me-1"></span> Fresh content weekly
+            </span>
+            <h1 class="display-3 fw-normal letter-spacing-tight mb-3">
+                Welcome to the <span class="brand-accent">Noche IQ</span> Blog
+            </h1>
+            <p class="lead text-muted mb-4 mx-auto" style="max-width: 640px;">
+                Ebooks, honest tech reviews, and curated PC &amp; mobile wallpapers — written and designed by Dennis Otieno.
+            </p>
+            <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center">
+                <a href="#latest" class="btn btn-primary btn-lg px-4 py-3 rounded-pill shadow-sm fw-semibold">Browse Posts</a>
+                <a href="#newsletter" class="btn btn-outline-primary btn-lg px-4 py-3 rounded-pill fw-semibold">Subscribe</a>
+            </div>
+        </div>
+        <div class="hero-decoration position-absolute top-0 start-0 w-100 h-100 overflow-hidden pointer-events-none z-1">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="py-5 py-lg-8">
+        <div class="container px-4 px-md-5">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <a href="#latest" data-filter-link="ebooks" class="category-card card border-0 shadow-sm hover-lift text-decoration-none h-100 p-4 p-lg-5">
+                        <div class="category-icon mb-3"><i class='bx bx-book-alt text-primary'></i></div>
+                        <h3 class="h5 fw-bold text-dark mb-2">Ebooks</h3>
+                        <p class="text-muted small mb-0">Free guides and playbooks on frontend, JavaScript, and career growth.</p>
+                    </a>
+                </div>
+                <div class="col-md-4">
+                    <a href="#latest" data-filter-link="reviews" class="category-card card border-0 shadow-sm hover-lift text-decoration-none h-100 p-4 p-lg-5">
+                        <div class="category-icon mb-3"><i class='bx bx-devices text-primary'></i></div>
+                        <h3 class="h5 fw-bold text-dark mb-2">Tech Reviews</h3>
+                        <p class="text-muted small mb-0">Hands-on takes on the tools, gadgets, and software I actually use.</p>
+                    </a>
+                </div>
+                <div class="col-md-4">
+                    <a href="#latest" data-filter-link="wallpapers" class="category-card card border-0 shadow-sm hover-lift text-decoration-none h-100 p-4 p-lg-5">
+                        <div class="category-icon mb-3"><i class='bx bx-image-alt text-primary'></i></div>
+                        <h3 class="h5 fw-bold text-dark mb-2">Wallpapers</h3>
+                        <p class="text-muted small mb-0">High-resolution wallpapers for your PC and mobile — free to download.</p>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Posts -->
+    <section id="latest" class="py-5 py-lg-8 bg-light-subtle">
+        <div class="container px-4 px-md-5">
+            <div class="row justify-content-center mb-4 text-center">
+                <div class="col-lg-8">
+                    <span class="section-tag d-inline-block mb-3"><i class='bx bx-news me-2'></i> Latest</span>
+                    <h2 class="display-6 fw-bold mb-3">From the Blog</h2>
+                    <p class="text-muted fs-6">Browse by category or scroll through everything.</p>
+                </div>
+            </div>
+
+            <!-- Filter tabs -->
+            <div class="d-flex flex-wrap justify-content-center gap-2 mb-5">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ebooks">Ebooks</button>
+                <button class="filter-btn" data-filter="reviews">Tech Reviews</button>
+                <button class="filter-btn" data-filter="wallpapers">Wallpapers</button>
+            </div>
+
+            <div class="row g-4" id="postGrid">
+                <!-- Post card -->
+                <div class="col-md-6 col-lg-4 post-item" data-category="reviews">
+                    <article class="post-card card h-100 border-0 shadow-sm hover-lift overflow-hidden">
+                        <div class="post-thumb post-thumb--reviews position-relative">
+                            <span class="post-badge">Tech Review</span>
+                            <i class='bx bx-devices thumb-icon'></i>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="post-meta small text-muted mb-2"><i class='bx bx-calendar me-1'></i> Nov 2026 &bull; 6 min read</div>
+                            <h3 class="h5 fw-bold mb-2">iPhone 17 Pro: A Developer's Take</h3>
+                            <p class="text-muted small mb-auto">What the latest iPhone means for mobile web performance, battery, and everyday dev workflows.</p>
+                            <a href="#" class="post-link text-primary fw-semibold mt-3 d-inline-flex align-items-center gap-1">Read more <i class='bx bx-right-arrow-alt'></i></a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4 post-item" data-category="ebooks">
+                    <article class="post-card card h-100 border-0 shadow-sm hover-lift overflow-hidden">
+                        <div class="post-thumb post-thumb--ebooks position-relative">
+                            <span class="post-badge">Ebook</span>
+                            <i class='bx bx-book-alt thumb-icon'></i>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="post-meta small text-muted mb-2"><i class='bx bx-calendar me-1'></i> Oct 2026 &bull; Free PDF</div>
+                            <h3 class="h5 fw-bold mb-2">The Frontend Field Guide</h3>
+                            <p class="text-muted small mb-auto">A free ebook covering HTML, CSS, JavaScript, and the mindset to ship real projects.</p>
+                            <a href="#" class="post-link text-primary fw-semibold mt-3 d-inline-flex align-items-center gap-1">Download <i class='bx bx-download'></i></a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4 post-item" data-category="wallpapers">
+                    <article class="post-card card h-100 border-0 shadow-sm hover-lift overflow-hidden">
+                        <div class="post-thumb post-thumb--wallpapers position-relative">
+                            <span class="post-badge">Wallpapers</span>
+                            <i class='bx bx-image-alt thumb-icon'></i>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="post-meta small text-muted mb-2"><i class='bx bx-calendar me-1'></i> Oct 2026 &bull; 4K Pack</div>
+                            <h3 class="h5 fw-bold mb-2">Minimal Gradient Wallpapers</h3>
+                            <p class="text-muted small mb-auto">A clean set of gradient wallpapers for desktop in crisp 4K resolution.</p>
+                            <a href="#" class="post-link text-primary fw-semibold mt-3 d-inline-flex align-items-center gap-1">Download <i class='bx bx-download'></i></a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4 post-item" data-category="reviews">
+                    <article class="post-card card h-100 border-0 shadow-sm hover-lift overflow-hidden">
+                        <div class="post-thumb post-thumb--reviews position-relative">
+                            <span class="post-badge">Tech Review</span>
+                            <i class='bx bx-keyboard thumb-icon'></i>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="post-meta small text-muted mb-2"><i class='bx bx-calendar me-1'></i> Sep 2026 &bull; 5 min read</div>
+                            <h3 class="h5 fw-bold mb-2">Best Budget Mechanical Keyboards</h3>
+                            <p class="text-muted small mb-auto">Three affordable keyboards that make long coding sessions a joy to type through.</p>
+                            <a href="#" class="post-link text-primary fw-semibold mt-3 d-inline-flex align-items-center gap-1">Read more <i class='bx bx-right-arrow-alt'></i></a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4 post-item" data-category="ebooks">
+                    <article class="post-card card h-100 border-0 shadow-sm hover-lift overflow-hidden">
+                        <div class="post-thumb post-thumb--ebooks position-relative">
+                            <span class="post-badge">Ebook</span>
+                            <i class='bx bx-code-alt thumb-icon'></i>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="post-meta small text-muted mb-2"><i class='bx bx-calendar me-1'></i> Sep 2026 &bull; Free PDF</div>
+                            <h3 class="h5 fw-bold mb-2">JavaScript Interview Playbook</h3>
+                            <p class="text-muted small mb-auto">The concepts, patterns, and questions that show up most in frontend interviews.</p>
+                            <a href="#" class="post-link text-primary fw-semibold mt-3 d-inline-flex align-items-center gap-1">Download <i class='bx bx-download'></i></a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-4 post-item" data-category="wallpapers">
+                    <article class="post-card card h-100 border-0 shadow-sm hover-lift overflow-hidden">
+                        <div class="post-thumb post-thumb--wallpapers position-relative">
+                            <span class="post-badge">Wallpapers</span>
+                            <i class='bx bx-mobile-alt thumb-icon'></i>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="post-meta small text-muted mb-2"><i class='bx bx-calendar me-1'></i> Aug 2026 &bull; Mobile Pack</div>
+                            <h3 class="h5 fw-bold mb-2">Neon Mobile Wallpaper Pack</h3>
+                            <p class="text-muted small mb-auto">Vivid neon-inspired wallpapers sized perfectly for modern smartphones.</p>
+                            <a href="#" class="post-link text-primary fw-semibold mt-3 d-inline-flex align-items-center gap-1">Download <i class='bx bx-download'></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section id="newsletter" class="py-5 py-lg-8">
+        <div class="container px-4 px-md-5">
+            <div class="newsletter-card card border-0 shadow-sm overflow-hidden">
+                <div class="card-body p-4 p-lg-5 text-center position-relative">
+                    <i class='bx bx-envelope-open newsletter-icon text-primary mb-3'></i>
+                    <h2 class="h3 fw-bold mb-2">Never miss a drop</h2>
+                    <p class="text-muted mb-4">Get new ebooks, reviews, and wallpaper packs straight to your inbox.</p>
+                    <form class="newsletter-form mx-auto" style="max-width: 480px;" onsubmit="return false;">
+                        <div class="input-group input-group-lg shadow-sm rounded-pill overflow-hidden">
+                            <input type="email" class="form-control border-0 px-4" placeholder="you@example.com" aria-label="Email address" required>
+                            <button class="btn btn-primary px-4 fw-semibold" type="submit">Subscribe</button>
+                        </div>
+                        <div class="form-text mt-2">No spam. Unsubscribe anytime.</div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-5 py-lg-8 bg-light-subtle">
+        <div class="container px-4 px-md-5">
+            <div class="row align-items-center g-5 justify-content-center">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <span class="section-tag d-inline-block mb-3"><i class='bx bx-user-circle me-2'></i> About the Blog</span>
+                    <h2 class="display-6 fw-bold mb-3">Hey, I'm Dennis 👋</h2>
+                    <p class="text-muted mb-3">I'm a frontend-focused web developer and the creator of Noche IQ. This blog is where I share the resources I wish I had — free ebooks, honest tech reviews, and wallpapers I design myself.</p>
+                    <p class="text-muted mb-4">Everything here is made to help you learn faster, work smarter, and make your setup look good.</p>
+                    <a href="https://github.com/Noche254" target="_blank" rel="noopener noreferrer" class="btn btn-primary px-4 py-3 rounded-pill fw-semibold">Visit my GitHub <i class='bx bxl-github ms-1'></i></a>
+                </div>
+                <div class="col-lg-5 text-center">
+                    <div class="about-visual rounded-4 shadow-sm p-5">
+                        <i class='bx bx-book-content display-1 text-primary mb-3'></i>
+                        <div class="fw-bold fs-5 text-dark">Noche IQ</div>
+                        <div class="text-muted small">Ebooks • Reviews • Wallpapers</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5 position-relative overflow-hidden">
+        <div class="position-absolute top-0 start-0 w-100 h-100 overflow-hidden pointer-events-none z-1">
+            <div class="footer-blob fb-1"></div>
+            <div class="footer-blob fb-2"></div>
+        </div>
+        <div class="container px-4 px-md-5 position-relative z-2">
+            <div class="row align-items-center">
+                <div class="col-md-7 text-center text-md-start">
+                    <a class="navbar-brand d-flex align-items-center gap-2 text-dark fw-bold fs-6 text-decoration-none" href="#home">
+                        <i class='bx bx-book-open text-primary'></i>
+                        <span>Noche IQ Blog</span>
+                    </a>
+                    <p class="text-muted small mb-0 mt-2">&copy; 2026 Dennis Otieno. All rights reserved.</p>
+                </div>
+                <div class="col-md-5 text-center text-md-end mt-3 mt-md-0">
+                    <a href="https://github.com/Noche254" class="text-dark me-3" title="GitHub"><i class='bx bxl-github fs-5'></i></a>
+                    <a href="https://www.linkedin.com/in/dennis-otieno-00199444a/" class="text-dark me-3" title="LinkedIn"><i class='bx bxl-linkedin fs-5'></i></a>
+                    <a href="https://x.com/Denoche254?t=3Sky_y5ntp74hAfAv7ARWw&s=09" class="text-dark me-3" title="Twitter"><i class='bx bxl-twitter fs-5'></i></a>
+                    <a href="https://wa.me/254746828063" class="text-dark" title="WhatsApp"><i class='bx bxl-whatsapp fs-5'></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top-btn position-fixed bottom-0 end-0 m-4 z-3 rounded-circle d-flex align-items-center justify-content-center" id="backToTopBtn" aria-label="Back to Top">
+        <i class='bx bx-chevron-up'></i>
+    </button>
+
+    <!-- Bootstrap 5.3.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
